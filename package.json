@@ -4,8 +4,8 @@
   "description": "AMM Solver is a sample solver for the Near Intents protocol, implementing Automated Market Maker functionality for a given pair of NEP-141 tokens.",
   "scripts": {
     "format": "prettier --write \"src/**/*.ts\" \"test/**/*.ts\"",
-    "start": "node -r tsconfig-paths/register -r ts-node/register src/main.ts",
-    "dev": "node -r tsconfig-paths/register -r ts-node/register --watch src/main.ts",
+    "start": "node init && node -r tsconfig-paths/register -r ts-node/register src/main.ts",
+    "dev": "node init && node -r tsconfig-paths/register -r ts-node/register --watch src/main.ts",
     "lint": "eslint \"{src,test}/**/*.ts\"",
     "test": "jest",
     "test:watch": "jest --watch",
